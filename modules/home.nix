@@ -11,6 +11,18 @@ in
     EDITOR = "nvim";
   };
 
+  # Cursor theme, shipped in the native hyprcursor format (plus xcursor/gtk).
+  home.pointerCursor = {
+    enable = true;
+    package = pkgs.catppuccin-cursors.macchiatoMauve;
+    name = "catppuccin-macchiato-mauve-cursors";
+    size = 24;
+
+    x11.enable = true;
+    gtk.enable = true;
+    hyprcursor.enable = true;
+  };
+
   home.stateVersion = "26.05";
 
   # Let home Manager install and manage itself.

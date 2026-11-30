@@ -11,13 +11,15 @@ local menu = "wofi --show drun"
 
 hl.on("hyprland.start", function()
 	hl.exec_cmd("$HOME/.config/hypr/start.sh")
-	hl.exec_cmd("hyprctl setcursor Adwaita 16")
+	hl.exec_cmd("hyprctl setcursor catppuccin-macchiato-mauve-cursors 24")
 	hl.exec_cmd("dbus-update-activation-environment --systemd WAYLAND_DISPLAY XDG_CURRENT_DESKTOP")
 	hl.exec_cmd("nm-applet")
 end)
 
-hl.env("XCURSOR_SIZE", "24")
-hl.env("HYPRCURSOR_SIZE", "48")
+	hl.env("XCURSOR_THEME", "catppuccin-macchiato-mauve-cursors")
+	hl.env("XCURSOR_SIZE", "24")
+	hl.env("HYPRCURSOR_THEME", "catppuccin-macchiato-mauve-cursors")
+	hl.env("HYPRCURSOR_SIZE", "24")
 
 -----------------------
 ---- LOOK AND FEEL ----
