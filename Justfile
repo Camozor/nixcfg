@@ -16,3 +16,6 @@ fmt:
 softlink:
 		ln -fs "$(pwd)/home/nvim" ~/.config/nvim
 		ln -fs "$(pwd)/home/hypr" ~/.config/hypr
+
+list-generations:
+		nixos-rebuild list-generations
