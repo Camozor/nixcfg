@@ -14,6 +14,8 @@
 
   programs.gamemode.enable = true;
 
+  boot.kernel.sysctl."kernel.split_lock_mitigate" = 0;
+
   environment.systemPackages = with pkgs; [
     steam-run
     heroic-unwrapped
