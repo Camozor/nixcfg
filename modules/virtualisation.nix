@@ -25,4 +25,8 @@
     virt-manager
     qemu
   ];
+
+  nixpkgs.config.permittedInsecurePackages = [
+    "cloud-hypervisor-53.1"
+  ];
 }
